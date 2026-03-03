@@ -220,6 +220,7 @@ YUI.add('moodle-availability_quizquestions-form', function(Y, NAME) {
         'base',
         'node',
         'event',
+        'escape',
         'moodle-core_availability-form'
     ]
 });
