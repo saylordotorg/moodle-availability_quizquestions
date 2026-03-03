@@ -1,0 +1,10 @@
+{
+    "name": "moodle-availability_quizquestions-form",
+    "builds": {
+        "moodle-availability_quizquestions-form": {
+            "jsfiles": [
+                "js/form.js"
+            ]
+        }
+    }
+}
