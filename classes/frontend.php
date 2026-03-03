@@ -52,7 +52,7 @@ class frontend extends \core_availability\frontend {
      * @param \section_info|null $section The section being edited (may be null).
      * @return array Positional array whose sole element is the quiz list.
      */
-    protected function get_javascript_init_params($course, $cm, $section): array {
+    protected function get_javascript_init_params($course, $cm = null, $section = null): array {
         $modinfo = get_fast_modinfo($course);
         $quizzes = [];
 
@@ -97,7 +97,7 @@ class frontend extends \core_availability\frontend {
      * @param \section_info|null $section
      * @return bool False when there are no quiz activities in the course.
      */
-    protected function allow_add($course, $cm, $section): bool {
+    public function allow_add($course, $cm = null, $section = null): bool {
         $modinfo = get_fast_modinfo($course);
         return !empty($modinfo->get_instances_of('quiz'));
     }
